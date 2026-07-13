@@ -649,16 +649,15 @@
       color: #fff;
     }
 
-    /* Project cards */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 24px;
+
+
+    #proj-grid {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 24px !important;
     }
 
-    .projects-grid .proj-card[style*="grid-column"] {
-      grid-column: 1 / -1;
-    }
+    #proj-grid .proj-card.hidden { display: none !important; }
 
     .proj-card {
       border-radius: 12px;
@@ -1563,11 +1562,11 @@
       <button class="filter-btn" onclick="filterProj(this,'cohort3')">Spring 2026</button>
     </div>
 
-    <div class="projects-grid" id="proj-grid">
+    <div id="proj-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:24px;">
 
       <!-- ── SPRING 2026 (COHORT 3) — REAL PROJECTS ── -->
 
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <a href="https://www.youtube.com/watch?v=QwyE83Fay4U" target="_blank" style="text-decoration:none;display:block;">
           <div class="proj-thumb" style="background:var(--navy);position:relative;">
             🎬
@@ -1586,7 +1585,7 @@
         </div>
       </div>
 
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1601,7 +1600,7 @@
         </div>
       </div>
 
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1616,7 +1615,7 @@
         </div>
       </div>
 
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1631,7 +1630,7 @@
         </div>
       </div>
 
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1650,7 +1649,7 @@
 
 
       <!-- ── SPRING 2026 — ECONOMICS GROUP D ── -->
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1666,7 +1665,7 @@
       </div>
 
       <!-- ── SPRING 2026 — HISTORY GROUP G ── -->
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1681,7 +1680,7 @@
         </div>
       </div>
       <!-- ── SPRING 2026 — LINGUISTICS GROUP ── -->
-      <div class="proj-card" data-type="cohort3">
+      <div class="proj-card"  data-type="cohort3">
         <div class="proj-thumb" style="background:var(--navy);">🎙️</div>
         <div class="proj-body">
           <div class="proj-type">Podcast · Debate</div>
@@ -1697,7 +1696,7 @@
       </div>
 
       <!-- ── SPRING 2026 — CIVICS GROUP ── -->
-      <div class="proj-card" data-type="cohort3" style="grid-column:1/-1;">
+      <div class="proj-card"  data-type="cohort3">
         <div style="background:var(--ink);border-radius:10px 10px 0 0;padding:18px 24px;display:flex;align-items:center;gap:10px;">
           <span style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--teal);">Civics · Spring 2026</span>
           <div style="flex:1;height:1px;background:rgba(255,255,255,0.08);"></div>
@@ -1734,7 +1733,7 @@
 
 
       <!-- ── COHORT 1 PLACEHOLDERS ── -->
-      <div class="proj-card" data-type="cohort1">
+      <div class="proj-card"  data-type="cohort1">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1749,7 +1748,7 @@
         </div>
       </div>
 
-      <div class="proj-card" data-type="cohort1">
+      <div class="proj-card"  data-type="cohort1">
         <div class="proj-thumb" style="background:var(--navy);">✍️</div>
         <div class="proj-body">
           <div class="proj-type">Blog Article</div>
@@ -1767,7 +1766,7 @@
       <!-- ── COHORT 2 ── -->
 
       <!-- Group A: Linguistics -->
-      <div class="proj-card" data-type="cohort2">
+      <div class="proj-card"  data-type="cohort2">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1783,7 +1782,7 @@
       </div>
 
       <!-- Group B: History (video) -->
-      <div class="proj-card" data-type="cohort2">
+      <div class="proj-card"  data-type="cohort2">
         <a href="https://youtu.be/8uLD4vTEeUw" target="_blank" style="text-decoration:none;display:block;">
           <div class="proj-thumb" style="background:var(--navy);position:relative;">
             🎬
@@ -1804,7 +1803,7 @@
       </div>
 
       <!-- Group D: Economics -->
-      <div class="proj-card" data-type="cohort2">
+      <div class="proj-card"  data-type="cohort2">
         <div class="proj-thumb" style="background:var(--navy);">📄</div>
         <div class="proj-body">
           <div class="proj-type">Research Paper</div>
@@ -1820,7 +1819,7 @@
       </div>
 
       <!-- Group E: Civics (video) -->
-      <div class="proj-card" data-type="cohort2">
+      <div class="proj-card"  data-type="cohort2">
         <a href="https://youtu.be/pplONXU4uts" target="_blank" style="text-decoration:none;display:block;">
           <div class="proj-thumb" style="background:var(--navy);position:relative;">
             🎬
@@ -1841,7 +1840,7 @@
       </div>
 
       <!-- Group G: Politics (video) -->
-      <div class="proj-card" data-type="cohort2">
+      <div class="proj-card"  data-type="cohort2">
         <a href="https://youtu.be/q2itylnRu_U" target="_blank" style="text-decoration:none;display:block;">
           <div class="proj-thumb" style="background:var(--navy);position:relative;">
             🎬
@@ -1861,10 +1860,7 @@
         </div>
       </div>
 
-    <button class="add-btn" onclick="toast('To add a project: copy one .proj-card block, paste it inside #proj-grid, and update the title, description, cohort data attribute, fellow name, and discipline.')">
-      <span class="add-btn-icon">＋</span>
-      <span style="font-weight:600;">Add a Capstone Project</span>
-    </button>
+
 
   </div>
 </div>
@@ -2521,8 +2517,12 @@
   function filterProj(btn, type) {
     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    document.querySelectorAll('.proj-card').forEach(c => {
-      c.style.display = (type === 'all' || c.dataset.type === type) ? '' : 'none';
+    document.querySelectorAll('#proj-grid .proj-card').forEach(c => {
+      if (type === 'all' || c.dataset.type === type) {
+        c.classList.remove('hidden');
+      } else {
+        c.classList.add('hidden');
+      }
     });
   }
 
